@@ -1,3 +1,6 @@
+# Objetivo:
+* Ajudar a controlar/regular a disseminação de fake news, verificando a veracidade das informações listadas em cada veículo de notícia, conhecido ou desconhecido.
+
 # Fronteiras do Negócio
 ### Prestador (desenvolvedor):
 * Analisar, apurar e divulgar informações verdadeiras.
