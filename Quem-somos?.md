@@ -1,7 +1,7 @@
-**# O RNWN**
+# O RNWN
 O RNWN apresenta informações/notícias de veículos confiáveis e verificados, com o intuito de apurar quais estão livres de fake news.
 
-**# Nossa equipe:**
+# Nossa equipe:
 
 ### Ana Clara Melo Senne - 32145101:
 Formada em ciência da computação pela Universidade Presbiteriana Mackenzie. Capitã da equipe de analise de dados e participante da equipe de Business intelligence durante 10 anos no picpay.
