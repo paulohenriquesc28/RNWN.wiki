@@ -1,5 +1,7 @@
 # O RNWN
-O RNWN (Real News Now!) apresenta informações/notícias de veículos confiáveis e verificados, com o intuito de apurar quais estão livres de fake news.
+O RNWN (Real News Now!) surge na necessidade de apuração das informações presentes nos meios de comunicação dos dias atuais.<br>
+O projeto tem o intuito de apresentar informações/notícias de veículos confiáveis e fazer a apuração das informações presentes, de maneira correta e neutra.<br>
+Viabilizando um mundo no qual um usuário X poderá ver apenas informações livres de Fake News.
 
 # Nossa equipe:
 
