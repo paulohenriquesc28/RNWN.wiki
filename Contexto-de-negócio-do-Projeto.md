@@ -25,5 +25,3 @@
 
 * **Suporte:**
 > * Recebe as contestações dos usários e os envia a explicação de sua possível dúvida;
-
-## Modelo do negócio
