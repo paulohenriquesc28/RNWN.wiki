@@ -10,4 +10,4 @@ Formada em ciência da computação pela Universidade Presbiteriana Mackenzie. C
 Formado em ciência da computação pela Universidade Presbiteriana Mackenzie. Gerente da parte de Desenvolvedor de aplicativos da IBM durante 10 anos.
 
 ### Paulo Henrique Sousa Camargo - 32138121:
-Formado em ciência da computação pela Universidade Presbiteriana Mackenzie. Gerente/gestor da parte de engenharia de dados/software com foco em aplicações na nuvem.
+Formado em ciência da computação pela Universidade Presbiteriana Mackenzie. Gerente/gestor da parte de engenharia de dados/software com foco em aplicações na nuvem na Indra energia.
