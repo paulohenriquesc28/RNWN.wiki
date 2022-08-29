@@ -1,5 +1,5 @@
 # O RNWN
-O RNWN apresenta informações/notícias de veículos confiáveis e verificados, com o intuito de apurar quais estão livres de fake news.
+O RNWN (Real News Now!) apresenta informações/notícias de veículos confiáveis e verificados, com o intuito de apurar quais estão livres de fake news.
 
 # Nossa equipe:
 
