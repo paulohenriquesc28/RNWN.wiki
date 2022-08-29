@@ -1,7 +1,8 @@
 # Resumo do projeto:
-O RNWN (Real News Now!) surge na necessidade de apuração das informações presentes nos meios de comunicação dos dias atuais.<br>
-O projeto tem o intuito de apresentar informações/notícias de veículos confiáveis e fazer a apuração das informações presentes, de maneira correta e neutra.<br>
-Viabilizando um mundo no qual um usuário X poderá ver apenas informações livres de Fake News.
+Nos dias atuais as fake news e a falta de informações necessárias é algo evitável.<br>
+Com isto o RNWN, um sistema, surge que na necessidade de apuração das informações presentes nos meios de comunicação dos dias atuais.<br>
+Com o intuito de apurar as informações/notícias de vários veículos de informação, de maneira correta e neutra.<br>
+Viabilizando um mundo no qual um usuário X poderá visualizar apenas informações livres de Fake News.
 
 # Nossa equipe:
 
