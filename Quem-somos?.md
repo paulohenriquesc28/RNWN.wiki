@@ -1,4 +1,4 @@
-# Resumo do projeto:
+## Resumo do projeto:
 
 Nos dias atuais as Fake News e a falta de informações necessárias/cruciais é algo recorrente nos últimos anos, a "desinformação" é um problema presente há muito tempo e até o momento sem nenhuma solução concreta para corrigir este problema, presente em muitas das ferramentas utilizadas no dia a dia de muitas pessoas.
 
