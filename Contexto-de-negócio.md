@@ -1,4 +1,4 @@
-# Atividades do projeto
+## Atividades do projeto
 
 **Pesquisador:**
 > * Pesquisa as noticias;
