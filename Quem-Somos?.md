@@ -1,8 +1,11 @@
 # Resumo do projeto:
-Nos dias atuais as fake news e a falta de informações necessárias é algo evitável.<br>
-Com isto o RNWN, um sistema, surge que na necessidade de apuração das informações presentes nos meios de comunicação dos dias atuais.<br>
-Com o intuito de apurar as informações/notícias de vários veículos de informação, de maneira correta e neutra.<br>
-Viabilizando um mundo no qual um usuário X poderá visualizar apenas informações livres de Fake News.
+Nos dias atuais as Fake News e a falta de informações necessárias/cruciais é algo recorrente nos últimos anos, a "desinformação" é um problema presente há muito tempo e até o momento sem nenhuma solução concreta para corrigir este problema, presente em muitas das ferramentas utilizadas no dia a dia de muitas pessoas.
+
+Com isso surge o RWNW, um sistema com o intuito de apurar as informações/notícias de vários veículos de informação, de maneira correta, concreta e neutra.
+
+Por exemplo: As redes sociais em época de eleições presidenciais são locais onde qualquer usuário (x) tem a liberdade de fazer um post de um pedaço de informação que, muitas vezes, não é puramente verdadeiro.
+
+O RWNW resolveria este problema apresentando uma conclusão sobre a veracidade daquele post e o seu devido esclarecimento sobre o porquê as informações contidas naquele post são verdadeiras ou falsas. Viabilizando um mundo no qual qualquer pessoa comum poderá visualizar apenas informações livres de Fake News.
 
 # Nossa equipe:
 
