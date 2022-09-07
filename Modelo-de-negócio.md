@@ -1,3 +1,5 @@
 ## Diagrama do modelo do negócio:
-(Primeiro rascunho antes da conversa com o professor sobre o tema)
-![Diagrama inicial](https://user-images.githubusercontent.com/50509609/187114393-dba6ef45-f767-42a3-8da7-640c2374f983.png)
+(Para conseguir ver o diagrama em tamnho real basta clicar na imagem!)
+<a href="https://github.com/paulohenriquesc28/RNWN/blob/main/Diagrama.svg">
+<img src="https://cdn.jsdelivr.net/gh/paulohenriquesc28/RNWN/Diagrama.svg">
+</a>
