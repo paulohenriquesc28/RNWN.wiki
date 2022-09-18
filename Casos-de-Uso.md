@@ -4,6 +4,8 @@
 
 <h2>Construção do Diagrama de Caso de Uso</h2>
 
+<hr>
+
 <h3>Atores</h3>
 <p>Para a elaboração do Diagrama de Caso de Uso, temos os seguintes atores:</p>
 <ul>
@@ -12,6 +14,8 @@
     <li>Apurador</li>
     <li>Usuário</li>
 </ul>
+
+<hr>
 
 <h3>Processos dos Atores</h3>
 <ul>
@@ -31,13 +35,17 @@
     </ul>
     <li>Apurador</li>
     <ul>
-        <li>Analiar conteúdo</li>
+        <li>Visualizar solicitações</li>
+        <li>Aprovar solicitação</li>
+        <li>Reprovar solicitação</li>
     </ul>
     <li>Usuário</li>
     <ul>
         <li>Avaliar conteúdo</li>
     </ul>
 </ul>
+
+<hr>
 
 <h3>Dicionário de Dados</h3>
 <p>No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de seus Casos de Uso.</p>
@@ -142,3 +150,8 @@
         </tr>
     </tbody>
 </table>
+
+<hr>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/diagramaCasoDeUso.jpg?raw=true" title="Diagrama de Caso de Uso" alt="O Diagrama de Caso de Uso do projeto.">
