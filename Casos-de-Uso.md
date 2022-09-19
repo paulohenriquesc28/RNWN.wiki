@@ -1,11 +1,3 @@
-<p>Nessa seção, temos o detalhamento da construção do Diagrama de Caso de Uso.</p>
-
-<hr>
-
-<h2>Construção do Diagrama de Caso de Uso</h2>
-
-<hr>
-
 <h3>Atores</h3>
 <p>Para a elaboração do Diagrama de Caso de Uso, temos os seguintes atores:</p>
 <ul>
