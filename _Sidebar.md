@@ -9,4 +9,5 @@
 4.1 [Atores](https://github.com/paulohenriquesc28/RNWN/wiki/Casos-de-Uso#atores)<br>
 4.2 [Processo dos atores](https://github.com/paulohenriquesc28/RNWN/wiki/Casos-de-Uso#processos-dos-atores)<br>
 4.3 [Dicionario dos dados](https://github.com/paulohenriquesc28/RNWN/wiki/Casos-de-Uso#dicion%C3%A1rio-de-dados)<br>
-4.4 [Diagrama dos casos de uso](https://github.com/paulohenriquesc28/RNWN/wiki/Casos-de-Uso#diagrama-de-caso-de-uso)
+4.4 [Diagrama dos casos de uso](https://github.com/paulohenriquesc28/RNWN/wiki/Casos-de-Uso#diagrama-de-caso-de-uso)<br>
+5. [**Prototipação**](https://github.com/paulohenriquesc28/RNWN/wiki/Prototipa%C3%A7%C3%A3o)<br>
