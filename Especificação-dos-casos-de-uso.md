@@ -1,1 +1,1 @@
-# Prototipação
+# Especificação dos casos de uso
