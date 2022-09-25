@@ -141,6 +141,6 @@
 <hr>
 
 <h3>Diagrama de Caso de Uso</h3>
-<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/diagramaCasoDeUso.jpg?raw=true" title="Diagrama de Caso de Uso" alt="O Diagrama de Caso de Uso do projeto.">
+<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/diagramaCasoDeUso.drawio.png?raw=true" title="Diagrama de Caso de Uso" alt="O Diagrama de Caso de Uso do projeto.">
 
 <hr>
