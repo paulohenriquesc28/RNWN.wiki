@@ -1,4 +1,8 @@
-### Caso de Uso Solicitar - Visão Apurador:
+## Avaliar solicitação de conteúdo
+Nome: Paulo Henrique Sousa Camargo <br>
+TIA: 32138121
+
+### Caso de Uso Avaliar solicitação de conteúdo - Visão Apurador:
 
 | Identificador | UC002 |
 | ------------- | ------------- |
