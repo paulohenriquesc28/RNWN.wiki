@@ -30,12 +30,14 @@ TIA: 32138121
 | 9. Apurador envia a aprovação do conteúdo para o sistema | |
 | | 10. Sistema disponibiliza o conteúdo para o usuário visualizar no RNWN |
 | | 11. Sistema notifica que o conteúdo foi disponibilizado com sucesso |
+| | 12. Sistema encerra fluxo |
 
 ### Fluxo alternativo - Passo 2: Não há solicitações.
 | Ações do ator | Ações do sistema |
 | ------------- | ------------- |
 | 2. Apurador busca no RNWN as solicitações pendentes | |
 | | 3. Sistema mostra que não existem solicitações pendentes |
+| | 4. Sistema encerra fluxo |
 
 ### Fluxo alternativo - Passo 5: Conteúdo não é aprovado.
 | Ações do ator | Ações do sistema |
@@ -43,3 +45,4 @@ TIA: 32138121
 | 5. Apurador reprova a solicitação | |
 | 6. Apurador envia a reprovação do conteúdo para o sistema | |
 | | 7. Sistema não disponibiliza o conteúdo no RNWN |
+| | 8. Sistema encerra fluxo |
