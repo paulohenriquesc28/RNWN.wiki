@@ -36,7 +36,7 @@
 **Usuário:**
 <ul>
   <li>Consome o conteúdo, validado pelos Apuradores da RNWN, disponível na plataforma;</li>
-  <li>Vota a favor ou contra a confiabilidade dos conteúdos;</li>
+  <li>Vota de 0 a 5 sobre a qualidade dos conteúdos;</li>
   <li>Quando sentir necessidade, levanta questionamentos/contestações a respeito do conteúdo, que serão respondidas pelo Pesquisador e validadas pelos Apuradores.</li>
 </ul>
 
