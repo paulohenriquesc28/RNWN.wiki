@@ -4,16 +4,16 @@ TIA: 32138121
 
 ### Caso de Uso Avaliar solicitação de conteúdo - Visão Apurador:
 
-| **Identificador **| **UC002 **|
+| **Identificador** | **UC002** |
 | ------------- | ------------- |
-| **Nome ** | Avaliar solicitação |
-| **Atores ** | Apurador (Principal) |
-| **Sumário** | Permitir aprovação da solicitação feita pelo pesquisador no RNWN |
-| **Complexidade** | Alta |
-| **Pré condições**  | Ter credencial para visualizar a solicitção |
-| **Pós condições**  | Enviar veredito da aprovação para o sistema |
-| **Pontos de inclusão** | Não há  |
-| **Pontos de extensão** | Não há |
+| Nome | Avaliar solicitação |
+| Atores | Apurador (Principal) |
+| Sumário | Permitir aprovação da solicitação feita pelo pesquisador no RNWN |
+| Complexidade | Alta |
+| Pré condições | Ter credencial para visualizar a solicitção |
+| Pós condições | Enviar veredito da aprovação para o sistema |
+| Pontos de inclusão | Não há  |
+| Pontos de extensão | Não há |
 
 
 ### Fluxo principal
