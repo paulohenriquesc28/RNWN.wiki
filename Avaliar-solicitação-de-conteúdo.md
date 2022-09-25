@@ -4,20 +4,20 @@ TIA: 32138121
 
 ### Caso de Uso Avaliar solicitação de conteúdo - Visão Apurador:
 
-| Identificador | UC002 |
+| **Identificador **| **UC002 **|
 | ------------- | ------------- |
-| Nome | Avaliar solicitação |
-| Atores | Apurador (Principal) |
-| Sumário | Permitir aprovação da solicitação feita pelo pesquisador no RNWN |
-| Complexidade | Alta |
-| Pré condições  | Ter credencial para visualizar a solicitção |
-| Pós condições  | Enviar veredito da aprovação para o sistema |
-| Pontos de inclusão | Não há  |
-| Pontos de extensão | Não há |
+| **Nome ** | Avaliar solicitação |
+| **Atores ** | Apurador (Principal) |
+| **Sumário** | Permitir aprovação da solicitação feita pelo pesquisador no RNWN |
+| **Complexidade** | Alta |
+| **Pré condições**  | Ter credencial para visualizar a solicitção |
+| **Pós condições**  | Enviar veredito da aprovação para o sistema |
+| **Pontos de inclusão** | Não há  |
+| **Pontos de extensão** | Não há |
 
 
 ### Fluxo principal
-| Ações do ator | Ações do sistema |
+| **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | 1. Apurador acessa o RNWN | |
 | 2. Apurador busca no RNWN as solicitações pendentes | |
@@ -33,14 +33,14 @@ TIA: 32138121
 | | 12. Sistema encerra fluxo |
 
 ### Fluxo alternativo - Passo 2: Não há solicitações.
-| Ações do ator | Ações do sistema |
+| **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | 2. Apurador busca no RNWN as solicitações pendentes | |
 | | 3. Sistema mostra que não existem solicitações pendentes |
 | | 4. Sistema encerra fluxo |
 
 ### Fluxo alternativo - Passo 5: Conteúdo não é aprovado.
-| Ações do ator | Ações do sistema |
+| **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | 5. Apurador reprova a solicitação | |
 | 6. Apurador envia a reprovação do conteúdo para o sistema | |
