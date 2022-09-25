@@ -28,7 +28,7 @@
     <li>Apurador</li>
     <ul>
         <li>Visualizar solicitações</li>
-        <li>Aprovar solicitação</li>
+        <li>Avaliar solicitação</li>
         <li>Reprovar solicitação</li>
     </ul>
     <li>Usuário</li>
@@ -126,14 +126,9 @@
             <td>O Apurador visualiza todas as solicitações que recebeu do Sistema.</td>
         </tr>
         <tr>
-            <td>Aprovar solicitação</td>
+            <td>Avaliar solicitação</td>
             <td>Apurador</td>
-            <td>Após analisar o conteúdo da solicitação, o Apurador aprova a solicitação.</td>
-        </tr>
-        <tr>
-            <td>Reprovar solicitação</td>
-            <td>Apurador</td>
-            <td>Após analisar o conteúdo da solicitação, o Apurador reprova a solicitação.</td>
+            <td>Após analisar o conteúdo da solicitação, o Apurador aprova ou reprova a solicitação.</td>
         </tr>
         <tr>
             <td>Avaliar conteúdo</td>
