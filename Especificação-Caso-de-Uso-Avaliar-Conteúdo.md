@@ -17,17 +17,17 @@ TIA: 32145101
 
 | Ações do ator | Ações do sistema |
 | ------------- | ------------- |
-| - | 1. O Sistema disponibiliza o conteúdo. |
-| 2. O Usuário lê o conteúdo. | - |
-| 3. O Usuário vota, na seção de votação da página, sobre a qualidade do conteúdo e descreve um comentário sobre a avaliação.  | - |
-| - | 4. O sistema valida se houve inserção de dados. |
-| 5. O Usuário submete a avaliação no Sistema. | - |
-| - | 6. O Sistema recebe a avaliação do Usuário. |
-| - | 7. O Sistema encaminha a avaliação para o Pesquisador. |
+|  | 1. O Sistema disponibiliza o conteúdo. |
+| 2. O Usuário lê o conteúdo. |  |
+| 3. O Usuário vota, na seção de votação da página, sobre a qualidade do conteúdo e descreve um comentário sobre a avaliação.  |  |
+|  | 4. O sistema valida se houve inserção de dados. |
+| 5. O Usuário submete a avaliação no Sistema. |  |
+|  | 6. O Sistema recebe a avaliação do Usuário. |
+|  | 7. O Sistema encaminha a avaliação para o Pesquisador. |
 
 ### Fluxo alternativo - Passo 4: não preencheu a votação e/ou o comentário.
 | Ações do ator | Ações do sistema |
 | ------------- | ------------- |
-| - | 5. O Sistema informa que é necessário preencher os dois campos para que a avaliação seja enviada. |
-| - | 6. O Sistema pede para o Usuário preencher todos os campos. |
-| - | 7. O fluxo retorna para o passo 3 do fluxo principal.  |
+|  | 5. O Sistema informa que é necessário preencher os dois campos para que a avaliação seja enviada. |
+|  | 6. O Sistema pede para o Usuário preencher todos os campos. |
+|  | 7. O fluxo retorna para o passo 3 do fluxo principal.  |
