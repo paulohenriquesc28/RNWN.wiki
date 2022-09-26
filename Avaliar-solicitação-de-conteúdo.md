@@ -8,10 +8,10 @@ TIA: 32138121
 | ------------- | ------------- |
 | Nome | Avaliar solicitação |
 | Atores | Apurador (Principal) |
-| Sumário | Permitir aprovação da solicitação feita pelo pesquisador no RNWN |
+| Sumário | Validação da solicitação feita pelo pesquisador no RNWN |
 | Complexidade | Alta |
 | Pré condições | Ter credencial para visualizar a solicitção |
-| Pós condições | Enviar veredito da aprovação para o sistema |
+| Pós condições | Enviar veredito da solicitação para o sistema |
 | Pontos de inclusão | Não há  |
 | Pontos de extensão | Não há |
 
