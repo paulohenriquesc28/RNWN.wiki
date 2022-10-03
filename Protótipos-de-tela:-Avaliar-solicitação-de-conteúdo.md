@@ -15,23 +15,32 @@ TIA: 32138121
 5. e 6. Ao acessar sistema exibe os dados da solicitação escolhida e faz a análise da solicitção:
 ![5](https://user-images.githubusercontent.com/50509609/193494212-bc02a1f7-0ef8-47a5-a7f1-5e454bd25129.png)
 
-7. Apurador aprova solicitação:
-![6](https://user-images.githubusercontent.com/50509609/193494472-e61de932-99eb-4fe6-9470-721b0f850ce6.png)
+7., 8., 9. e 10. Apurador aprova solicitação, envia a aprovação do conteúdo para o sistema, disponibiliza o conteúdo para o usuário visualizar no RNWN e notifica que o conteúdo foi disponibilizado com sucesso:
+![6](https://user-images.githubusercontent.com/50509609/193496194-d055d6a2-5db7-42dc-9fbf-90fb7f7d0500.png)
+
+
+8. Sistema encerra Fluxo.
 
 ### Fluxo alternativo 1:
 2. e 3. Apurador busca no RNWN as solicitações pendentes, Sistema mostra que não existem solicitações pendentes:
 ![Fluxo alternativo 1](https://user-images.githubusercontent.com/50509609/193494495-b3a11795-42e6-48a6-abb2-8e5cd584d4a9.png)
 
+4. Sistema encerra Fluxo.
+
 ### Fluxo alternativo 2:
 2. Apurador busca no RNWN solicitações concluídas:
+![Fluxo alternativo 2](https://user-images.githubusercontent.com/50509609/193495783-3336d694-8691-4d5e-9a95-3817c8a186ed.png)
+
+3. Apurador escolhe e acessa uma solicitação:
 ![Fluxo alternativo 2 2](https://user-images.githubusercontent.com/50509609/193494739-38d2d289-3860-4652-b38a-ed93ef0d210e.png)
 
-3. Apurador visualiza solicitações concluídas:
+4. Sistema mostra solicitações concluídas:
 ![Fluxo alternativo 2 3](https://user-images.githubusercontent.com/50509609/193494719-beb2e9d6-c01f-44de-b6f6-6ffdf83b61ae.png)
+
+5. Sistema encerra Fluxo.
 
 ### Fluxo alternativo 3:
 7. Apurador reprova solicitação:
 ![Fluxo alternativo 3](https://user-images.githubusercontent.com/50509609/193494761-840b71b4-f37b-4ae9-b0d0-4ba117f45f04.png)
 
-
-
+8. Sistema encerra Fluxo.
