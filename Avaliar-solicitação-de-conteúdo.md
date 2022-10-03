@@ -10,7 +10,7 @@ TIA: 32138121
 | Atores | Apurador (Principal) |
 | Sumário | Validação da solicitação feita pelo pesquisador no RNWN |
 | Complexidade | Alta |
-| Pré condições | Ter credencial para visualizar a solicitção |
+| Pré condições | Ter uma solicitação pendente |
 | Pós condições | Enviar veredito da solicitação para o sistema |
 | Pontos de inclusão | Não há  |
 | Pontos de extensão | Não há |
