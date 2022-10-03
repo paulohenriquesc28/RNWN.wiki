@@ -29,5 +29,5 @@ TIA: 42082293
 | Ações do ator | Ações do sistema |
 | ------------- | ---------------- |
 |  | 4. O sistema informa que o tipo de arquivo anexado é inválido. |
-|  | 5. O sistema pede que o usuário anexe arquivos com tipos válidos e exibe os tipos possíveis. |
+|  | 5. O sistema pede que o usuário anexe arquivos com tipos válidos.|
 |  | 6. O fluxo retorna para o passo 2 do fluxo principal. |
