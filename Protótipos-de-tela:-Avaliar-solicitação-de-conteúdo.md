@@ -21,26 +21,24 @@ TIA: 32138121
 
 8. Sistema encerra Fluxo.
 
-### Fluxo alternativo 1:
-2. e 3. Apurador busca no RNWN as solicitações pendentes, Sistema mostra que não existem solicitações pendentes:
-![Fluxo alternativo 1](https://user-images.githubusercontent.com/50509609/193494495-b3a11795-42e6-48a6-abb2-8e5cd584d4a9.png)
-
-4. Sistema encerra Fluxo.
-
-### Fluxo alternativo 2:
+### Fluxo alternativo - Passo 2: Apurador busca no RNWN solicitações concluídas.
 2. Apurador busca no RNWN solicitações concluídas:
 ![Fluxo alternativo 2](https://user-images.githubusercontent.com/50509609/193495783-3336d694-8691-4d5e-9a95-3817c8a186ed.png)
-
 3. Apurador escolhe e acessa uma solicitação:
 ![Fluxo alternativo 2 2](https://user-images.githubusercontent.com/50509609/193494739-38d2d289-3860-4652-b38a-ed93ef0d210e.png)
-
 4. Sistema mostra solicitações concluídas:
 ![Fluxo alternativo 2 3](https://user-images.githubusercontent.com/50509609/193494719-beb2e9d6-c01f-44de-b6f6-6ffdf83b61ae.png)
-
 5. Sistema encerra Fluxo.
 
-### Fluxo alternativo 3:
-7. Apurador reprova solicitação:
-![Fluxo alternativo 3](https://user-images.githubusercontent.com/50509609/193494761-840b71b4-f37b-4ae9-b0d0-4ba117f45f04.png)
+### Fluxo alternativo - Passo 3: Não há solicitações.
 
-8. Sistema encerra Fluxo.
+3. Sistema mostra que não existem solicitações pendentes:
+![Fluxo alternativo 1](https://user-images.githubusercontent.com/50509609/193494495-b3a11795-42e6-48a6-abb2-8e5cd584d4a9.png)
+4. Sistema encerra Fluxo.
+
+### Fluxo alternativo - Passo 7: Conteúdo não é aprovado.
+
+7. e 8. Apurador reprova solicitação e envia a repovação para o sistema:
+![Fluxo alternativo 3](https://user-images.githubusercontent.com/50509609/193494761-840b71b4-f37b-4ae9-b0d0-4ba117f45f04.png)
+9. Sistema não disponibiliza o conteúdo no RNWN
+10. Sistema encerra fluxo
