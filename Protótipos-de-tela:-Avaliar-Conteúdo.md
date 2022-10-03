@@ -13,7 +13,7 @@
 <hr>
 
 <h3>Modal do formulário de avaliação do conteúdo</h3>
-<p>Tela onde o usuário preencherá as informações necessárias para criar uma avaliação.</p>
+<p>Quando o usuário terminar a leitura da matéria, aparece um modal onde o usuário preencherá as informações necessárias para criar uma avaliação.</p>
 <img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/form_avaliacao_conteudo.png">
 
 <hr>
