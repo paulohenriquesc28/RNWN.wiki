@@ -18,5 +18,4 @@
 <li><a href="https://github.com/paulohenriquesc28/RNWN/wiki/Prot%C3%B3tipos-de-tela:-Avaliar-Conte%C3%BAdo">UC003 - Avaliar Conteúdo </a></li>
 </ul>
 </li>
-<li>
 </ul>
