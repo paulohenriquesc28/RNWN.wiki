@@ -34,7 +34,7 @@
 <hr>
 
 <h2>Alerta de tipo de arquivo inválido.</h2>
-<h3>Ao tentar enviar um formulário com tipos de arquivos inválidos, o usuário recebe um aviso em vermelho na tela e visualiza um 'X' vermelho em cima do arquivo inválido.</p>
+<p>Ao tentar enviar um formulário com tipos de arquivos inválidos, o usuário recebe um aviso em vermelho na tela e visualiza um 'X' vermelho em cima do arquivo inválido.</p>
 <img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/prototipos/luiz/Solicitar%20An%C3%A1lise%20de%20Conte%C3%BAdo%20-%20Preenchido%20Errado%20Aviso.png?raw=true">
 
 
