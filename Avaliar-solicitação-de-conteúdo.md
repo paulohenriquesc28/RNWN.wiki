@@ -48,7 +48,7 @@ TIA: 32138121
 ### Fluxo alternativo - Passo 5: Conteúdo não é aprovado.
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
-| 5. Apurador reprova a solicitação | |
-| 6. Apurador envia a reprovação do conteúdo para o sistema | |
-| | 7. Sistema não disponibiliza o conteúdo no RNWN |
-| | 8. Sistema encerra fluxo |
+| 7. Apurador reprova a solicitação | |
+| 8. Apurador envia a reprovação do conteúdo para o sistema | |
+| | 9. Sistema não disponibiliza o conteúdo no RNWN |
+| | 10. Sistema encerra fluxo |
