@@ -12,30 +12,36 @@
 
 <hr>
 
-<h3>Preenchimento do formulário da solicitação de análise de conteúdo</h3>
-<p>Tela onde o usuário preenche as informações necessárias para criar uma solicitação e anexa os arquivos que serão analisados pelo Apurador.</p>
-<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/prototipos/luiz/Solicitar%20An%C3%A1lise%20de%20Conte%C3%BAdo%20-%20Preenchido.png?raw=true">
+<h3>Modal do formulário de avaliação do conteúdo</h3>
+<p>Tela onde o usuário preencherá as informações necessárias para criar uma avaliação.</p>
+<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/form_avaliacao_conteudo.png">
 
 <hr>
 
-<h3>Confirmação de envio da solicitação</h3>
-<p>O usuário recebe uma confirmação do envio da solicitação dele.</p>
-<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/prototipos/luiz/Solicitar%20An%C3%A1lise%20de%20Conte%C3%BAdo%20-%20Enviado.png?raw=true">
+<h3>Preenchimento do formulário de avaliação do conteúdo</h3>
+<p>Tela onde o usuário preencheu as informações necessárias para criar uma avaliação.</p>
+<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/form_avaliacao_conteudo_preenchido_certo.png">
+
+<hr>
+
+<h3>Confirmação de envio da avaliação</h3>
+<p>O usuário recebe uma confirmação do envio da avaliação dele.</p>
+<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/avaliacao_enviada.png">
 
 <hr>
 
 <h2>Fluxo Alternativo</h2>
 
-<h2>Tipo dos arquivos inválido.</h2>
-<h3>Preenchimento do formulário da solicitação de análise de conteúdo</h3>
-<p>O usuário anexa um arquivo de tipo inválido no formulário.</p>
-<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/prototipos/luiz/Solicitar%20An%C3%A1lise%20de%20Conte%C3%BAdo%20-%20Preenchido%20Errado.png?raw=true">
+<h2>Preenchimento incompleto.</h2>
+<h3>Preenchimento do formulário de avaliação conteúdo está incompleto</h3>
+<p>O usuário não preenche um campo obrigatório no formulário.</p>
+<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/form_avaliacao_conteudo_preenchido_errado.png">
 
 <hr>
 
-<h2>Alerta de tipo de arquivo inválido.</h2>
-<p>Ao tentar enviar um formulário com tipos de arquivos inválidos, o usuário recebe um aviso em vermelho na tela e visualiza um 'X' vermelho em cima do arquivo inválido.</p>
-<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/prototipos/luiz/Solicitar%20An%C3%A1lise%20de%20Conte%C3%BAdo%20-%20Preenchido%20Errado%20Aviso.png?raw=true">
+<h2>Alerta de erro, campo obrigatório não preenchido.</h2>
+<p>Ao tentar enviar um formulário com um campo obrigatório não preenchido, o usuário recebe um alerta em vermelho na tela e o campo não preenchido fica destacado em vermelho</p>
+<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/form_avaliacao_conteudo_alerta_erro.png">
 
 
 
