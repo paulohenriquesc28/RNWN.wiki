@@ -37,7 +37,7 @@ TIA: 32138121
 | 2. Apurador busca no RNWN solicitações concluídas| |
 | 3. Apurador escolhe e acessa uma solicitação | |
 | | 4. Sistema mostra solicitação concluída escolhida |
-| | 4. Sistema encerra fluxo |
+| | 5. Sistema encerra fluxo |
 
 ### Fluxo alternativo - Passo 3: Não há solicitações.
 | **Ações do ator** | **Ações do sistema** |
@@ -45,7 +45,7 @@ TIA: 32138121
 | | 3. Sistema mostra que não existem solicitações pendentes |
 | | 4. Sistema encerra fluxo |
 
-### Fluxo alternativo - Passo 5: Conteúdo não é aprovado.
+### Fluxo alternativo - Passo 7: Conteúdo não é aprovado.
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | 7. Apurador reprova a solicitação | |
