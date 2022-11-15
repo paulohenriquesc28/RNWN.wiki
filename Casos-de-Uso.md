@@ -2,7 +2,6 @@
 <p>Para a elaboração do Diagrama de Caso de Uso, temos os seguintes atores:</p>
 <ul>
     <li>Pesquisador</li>
-    <li>Sistema</li>
     <li>Apurador</li>
     <li>Usuário</li>
 </ul>
@@ -17,13 +16,6 @@
         <li>Visualizar solicitações</li>
         <li>Visualizar avaliações</li>
         <li>Responder avaliação</li>
-    </ul>
-    <li>Sistema</li>
-    <ul>
-        <li>Encaminhar solicitação</li>
-        <li>Encaminhar resposta da solicitação</li>
-        <li>Encaminhar avaliação de conteúdo</li>
-        <li>Encaminhar resposta de avaliação</li>
     </ul>
     <li>Apurador</li>
     <ul>
@@ -54,10 +46,6 @@
         <tr>
             <td>Pesquisador</td>
             <td>Responsável por enviar conteúdos para análise, mantê-los atualizados e responder avaliações dos Usuários.</td>
-        </tr>
-        <tr>
-            <td>Sistema</td>
-            <td>Responsável por intermediar todos os processos entre os Atores.</td>
         </tr>
         <tr>
             <td>Apurador</td>
@@ -99,26 +87,6 @@
             <td>Responder avaliação</td>
             <td>Pesquisador</td>
             <td>O pesquisador poderá responder a qualquer avaliação feita por algum usuário.</td>
-        </tr>
-        <tr>
-            <td>Encaminhar solicitação</td>
-            <td>Sistema</td>
-            <td>O Sistema recebe a solicitação do Pesquisador e encaminha para o Apurador.</td>
-        </tr>
-        <tr>
-            <td>Encaminhar resposta da solicitação</td>
-            <td>Sistema</td>
-            <td>O Sistema recebe a resposta da avaliação do Apurador e encaminha para o Pesquisador.</td>
-        </tr>
-        <tr>
-            <td>Encaminhar avaliação de conteúdo</td>
-            <td>Sistema</td>
-            <td>O Sistema recebe a avaliação do Usuário e encaminha para o Pesquisador.</td>
-        </tr>
-        <tr>
-            <td>Encaminhar resposta de avaliação</td>
-            <td>Sistema</td>
-            <td>O Sistema recebe a resposta do Pesquisador e encaminha para o Usuário.</td>
         </tr>
         <tr>
             <td>Visualizar solicitações</td>
