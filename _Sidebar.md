@@ -19,7 +19,7 @@
 6.2 [UC002 - Avaliar solicitação de conteúdo](https://github.com/paulohenriquesc28/RNWN/wiki/Prot%C3%B3tipos-de-tela:-Avaliar-solicita%C3%A7%C3%A3o-de-conte%C3%BAdo)<br>
 6.3 [UC003 - Avaliar Conteúdo ](https://github.com/paulohenriquesc28/RNWN/wiki/Prot%C3%B3tipos-de-tela:-Avaliar-Conte%C3%BAdo)<br>
 7. [**Diagrama de classes de domínio**](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio)<br>
-7.1 [Substantivos utilizados]()<br>
+7.1 [Substantivos utilizados](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio#identificando-as-classes-a-partir-dos-casos-de-uso)<br>
 7.2 [Diagrama de classes]()<br>
-7.3 [Dicionário]()<br>
+7.3 [Dicionário](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio#dicion%C3%A1rio)<br>
 7.3 [Multiplicidades]()<br>
