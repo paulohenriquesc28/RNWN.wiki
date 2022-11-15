@@ -22,11 +22,55 @@
         <th>Descrição</th>
     </tr>
     <tr>
-        <td>Solicitações</td>
-        <td>Um conjunto de solicitações de análise de conteúdo que o pesquisador possui.</td>
+        <td>Nome</td>
+        <td>Nome do pesquisador</td>
     </tr>
     <tr>
-        <td>Avaliações</td>
-        <td>Um conjunto de avaliações que o pesquisador recebeu.</td>
+        <td>Email</td>
+        <td>Email do pesquisador</td>
+    </tr>
+    <tr>
+        <td>CPF</td>
+        <td>CPF do pesquisador</td>
+    </tr>
+</table>
+<h3>Apurador</h3>
+<p>A classe 'apurador' representa o ator 'apurador' do caso de uso.</p>
+<table>
+    <tr>
+        <th>Atributos</th>
+        <th>Descrição</th>
+    </tr>
+    <tr>
+        <td>Nome</td>
+        <td>Nome do apurador</td>
+    </tr>
+    <tr>
+        <td>Email</td>
+        <td>Email do apurador</td>
+    </tr>
+    <tr>
+        <td>CPF</td>
+        <td>CPF do apurador</td>
+    </tr>
+</table>
+<h3>Usuário</h3>
+<p>A classe 'usuário' representa o ator 'usuário' do caso de uso.</p>
+<table>
+    <tr>
+        <th>Atributos</th>
+        <th>Descrição</th>
+    </tr>
+    <tr>
+        <td>Nome</td>
+        <td>Nome do usuário</td>
+    </tr>
+    <tr>
+        <td>Email</td>
+        <td>Email do usuário</td>
+    </tr>
+    <tr>
+        <td>CPF</td>
+        <td>CPF do usuário</td>
     </tr>
 </table>
