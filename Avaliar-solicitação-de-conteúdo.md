@@ -25,8 +25,8 @@ TIA: 32138121
 | 4. Apurador escolhe e acessa uma solicitação | |
 | | 5. Sistema exibe os dados da solicitação escolhida |
 | 6. Apurador faz a análise da solicitação | |
-| 7. Apurador aprova a solicitação | |
-| 8. Apurador envia a aprovação do conteúdo para o sistema | |
+| 7. Apurador aprova a solicitação, com isso aprovando o conteúdo | |
+| | 8. Sistema registra que a solicitação foi aprovada pelo apurador|
 | | 9. Sistema disponibiliza o conteúdo para o usuário visualizar no RNWN |
 | | 10. Sistema notifica que o conteúdo foi disponibilizado com sucesso |
 | | 11. Sistema encerra fluxo |
@@ -48,7 +48,8 @@ TIA: 32138121
 ### Fluxo alternativo - Passo 7: Conteúdo não é aprovado.
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
-| 7. Apurador reprova a solicitação | |
-| 8. Apurador envia a reprovação do conteúdo para o sistema | |
+| 7. Apurador reprova a solicitação, reprovando o conteúdo | |
+| | 8. Sistema registra que a solicitação foi reprovada pelo apurador|
 | | 9. Sistema não disponibiliza o conteúdo no RNWN |
-| | 10. Sistema encerra fluxo |
+| | 10.Sistema notifica que o conteúdo não foi disponibilizado com sucesso |
+| | 11. Sistema encerra fluxo |
