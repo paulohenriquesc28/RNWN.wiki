@@ -102,3 +102,43 @@
         <td>Os comentários feitos por um usuário em relação a uma avaliação</td>
     </tr>
 </table>
+
+<hr>
+
+<h2>Multiplicidades</h2>
+<ul>
+    <li>Pesquisador</li>
+    <ul>
+        <li>Um pesquisador pode enviar várias solicitações</li>
+        <li>Um pesquisador pode ser o autor de vários conteúdos</li>
+    </ul>
+    <li>Solicitação</li>
+    <ul>
+        <li>Uma solicitação está atrelada apenas a um pesquisador.</li>
+        <li>Uma solicitação é apurada por apenas um apurador.</li>
+        <li>Uma solicitação contém apenas um conteúdo.</li>
+    </ul>
+    <li>Conteúdo</li>
+    <ul>
+        <li>Um conteúdo pertence a apenas um pesquisador.</li>
+        <li>Um conteúdo pode ter várias avaliações</li>
+    </ul>
+    <li>Apurador</li>
+    <ul>
+        <li>Um apurador pode apurar várias solicitações</li>
+    </ul>
+    <li>Usuário</li>
+    <ul>
+        <li>Um usuário pode fazer várias avaliações</li>
+    </ul>
+    <li>Avaliação</li>
+    <ul>
+        <li>Uma avaliação corresponde a um conteúdo</li>
+        <li>Uma avaliação pertence a um usuário</li>
+    </ul>
+</ul>
+
+<hr>
+
+<h2>Diagrama de Classes</h2>
+<img src="https://raw.githubusercontent.com/paulohenriquesc28/RNWN/main/img/classDiagram.drawio.png">
