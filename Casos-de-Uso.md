@@ -1,139 +1,114 @@
-<h1>Diagrama de Classe de Domínio</h1>
-<h2>Identificando as Classes a partir dos Casos de Uso</h2>
-<p>A partir dos Casos de Uso, identificamos os seguintes substantivos que representarão as nossas classes:</p>
+<h3>Atores</h3>
+<p>Para a elaboração do Diagrama de Caso de Uso, temos os seguintes atores:</p>
 <ul>
     <li>Pesquisador</li>
-    <li>Solicitação</li>
-    <li>Conteúdo</li>
     <li>Apurador</li>
     <li>Usuário</li>
-    <li>Avaliação</li>
 </ul>
-<hr>
-
-<h2>Dicionário</h2>
-
-<h3>Pesquisador</h3>
-<p>A classe 'Pesquisador' representa o ator 'pesquisador' do caso de uso.</p>
-<table>
-    <tr>
-        <th>Atributo</th>
-        <th>Descrição</th>
-    </tr>
-    <tr>
-        <td>nome</td>
-        <td>O nome do pesquisador</td>
-    </tr>
-</table>
-
-<h3>Solicitação</h3>
-<p>A classe 'Solicitação' representa a solicitação de análise de conteúdo que é enviada pelo pesquisador para o apurador.</p>
-<table>
-    <tr>
-        <th>Atributo</th>
-        <th>Descrição</th>
-    </tr>
-    <tr>
-        <td>status</td>
-        <td>O status de uma solicitação representa as fases do processo de apuração de um conteúdo. O status pode ser 'aprovado', 'recusado', ou 'em análise'.</td>
-    </tr>
-</table>
-
-<h3>Conteúdo</h3>
-<p>A classe 'Conteúdo'</p>
-<table>
-    <tr>
-        <th>Atributo</th>
-        <th>Descrição</th>
-    </tr>
-    <tr>
-        <td>titulo</td>
-        <td>O titulo de um conteúdo</td>
-    </tr>
-    <tr>
-        <td>descricao</td>
-        <td>A descrição de um conteúdo</td>
-    </tr>
-    <tr>
-        <td>arquivos</td>
-        <td>Os arquivos que estão anexados ao conteúdo</td>
-    </tr>
-</table>
-
-<h3>Apurador</h3>
-<p>A classe 'Apurador' representa o ator 'apurador' do caso de uso.</p>
-<table>
-    <tr>
-        <th>Atributo</th>
-        <th>Descrição</th>
-    </tr>
-    <tr>
-        <td>nome</td>
-        <td>O nome do apurador</td>
-    </tr>
-</table>
-
-<h3>Usuário</h3>
-<p>A classe 'Usuário' representa o ator 'usuário' do caso de uso.</p>
-<table>
-    <tr>
-        <th>Atributo</th>
-        <th>Descrição</th>
-    </tr>
-    <tr>
-        <td>nome</td>
-        <td>O nome do usuário</td>
-    </tr>
-</table>
-
-<h3>Avaliação</h3>
-<p>A classe 'Avaliação' representa as avaliações dos usuários em relação aos conteúdos disponíveis na plataforma.</p>
-<table>
-    <tr>
-        <th>Atributo</th>
-        <th>Descrição</th>
-    </tr>
-    <tr>
-        <td>nota</td>
-        <td>A nota dada por um usuário</td>
-    </tr>
-    <tr>
-        <td>comentario</td>
-        <td>Os comentários feitos por um usuário em relação a uma avaliação</td>
-    </tr>
-</table>
 
 <hr>
 
-<h2>Multiplicidades</h2>
+<h3>Processos dos Atores</h3>
 <ul>
     <li>Pesquisador</li>
     <ul>
-        <li>Um pesquisador pode enviar várias solicitações</li>
-        <li>Um pesquisador pode ser o autor de vários conteúdos</li>
-    </ul>
-    <li>Solicitação</li>
-    <ul>
-        <li>Uma solicitação está atrelada apenas a um pesquisador.</li>
-        <li>Uma solicitação é apurada por apenas um apurador.</li>
-        <li>Uma solicitação contém apenas um conteúdo.</li>
-    </ul>
-    <li>Conteúdo</li>
-    <ul>
-        <li>Um conteúdo pertence a apenas um pesquisador.</li>
-        <li>Um conteúdo pode ter várias avaliações</li>
+        <li>Solicitar análise de conteúdo</li>
+        <li>Visualizar solicitações</li>
+        <li>Visualizar avaliações</li>
+        <li>Responder avaliação</li>
     </ul>
     <li>Apurador</li>
     <ul>
-        <li>Um apurador pode apurar várias solicitações</li>
+        <li>Visualizar solicitações</li>
+        <li>Avaliar solicitação</li>
+        <li>Reprovar solicitação</li>
     </ul>
     <li>Usuário</li>
     <ul>
-        <li>Um usuário pode fazer várias avaliações</li>
-    </ul>
-    <li>Avaliação</li>
-    <ul>
-        <li>Uma avaliação corresponde a um conteúdo</li>
-        <li>Uma avaliação pertence a um usuário</li>
+        <li>Avaliar conteúdo</li>
     </ul>
 </ul>
+
+<hr>
+
+<h3>Dicionário de Dados</h3>
+<p>No Dicionário de Dados abaixo, temos uma descrição resumida dos Atores e de seus Casos de Uso.</p>
+
+<h4>Atores</h4>
+<table role="table">
+    <thead>
+        <tr>
+            <th co>Ator</th>
+            <th>Descrição</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Pesquisador</td>
+            <td>Responsável por enviar conteúdos para análise, mantê-los atualizados e responder avaliações dos Usuários.</td>
+        </tr>
+        <tr>
+            <td>Apurador</td>
+            <td>Responsável por analisar o conteúdo recebido e aprová-lo ou recusá-lo. Além disso, atualiza o status das solicitações de análise.</td>
+        </tr>
+        <tr>
+            <td>Usuário</td>
+            <td>Consumirá todo o conteúdo aprovado na plataforma e é capaz de avaliar os conteúdos.</td>
+        </tr>
+    </tbody>
+</table>
+
+<h4>Casos de Uso</h4>
+<table>
+    <thead>
+        <tr>
+            <th>Caso de Uso</th>
+            <th>Ator</th>
+            <th>Descrição</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Solicitar análise de conteúdo</td>
+            <td>Pesquisador</td>
+            <td>O pesquisador irá enviar um conteúdo para análise. Ele irá preencher uma solicitação, que será enviada para o Sistema e, posteriormente, encaminhada para um Apurador realizar a análise.</td>
+        </tr>
+        <tr>
+            <td>Visualizar solicitações</td>
+            <td>Pesquisador</td>
+            <td>O pesquisador poderá visualizar todas as solicitações que ele já realizou, bem como status de cada uma. O status pode ser 'aprovado', 'recusado', ou 'em análise'.</td>
+        </tr>
+        <tr>
+            <td>Visualizar avaliações</td>
+            <td>Pesquisador</td>
+            <td>O pesquisador poderá visualizar todas as avaliações que os usuários fizeram em relação ao conteúdo dele.</td>
+        </tr>
+        <tr>
+            <td>Responder avaliação</td>
+            <td>Pesquisador</td>
+            <td>O pesquisador poderá responder a qualquer avaliação feita por algum usuário.</td>
+        </tr>
+        <tr>
+            <td>Visualizar solicitações</td>
+            <td>Apurador</td>
+            <td>O Apurador visualiza todas as solicitações que recebeu do Sistema.</td>
+        </tr>
+        <tr>
+            <td>Avaliar solicitação</td>
+            <td>Apurador</td>
+            <td>Após analisar o conteúdo da solicitação, o Apurador aprova ou reprova a solicitação.</td>
+        </tr>
+        <tr>
+            <td>Avaliar conteúdo</td>
+            <td>Usuário</td>
+            <td>O usuário lê um conteúdo disponibilizado na plataforma e pode avaliá-lo, dando uma nota de 0 a 5 estrelas e adicionando um comentário. A avaliação será enviada ao Sistema e, posteriormente, encaminhada para o Pesquisador.</td>
+        </tr>
+    </tbody>
+</table>
+
+<hr>
+
+<h3>Diagrama de Caso de Uso</h3>
+<img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/NewDiagramaCasoDeUsoAjustado.drawio.png" title="Diagrama de Caso de Uso" alt="O Diagrama de Caso de Uso do projeto.">
+
+<hr>
