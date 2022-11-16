@@ -28,6 +28,6 @@ TIA: 32145101
 ### Fluxo alternativo - Passo 5: Usuário não preencheu a votação e/ou o comentário.
 | Ações do ator | Ações do sistema |
 | ------------- | ------------- |
-|  | 6. O Sistema destaca em vermelho o(s) campo(s) não preenchido(s) pelo Usuário e informa que é orbigatório o preenchimento para que a avaliação seja enviada. |
+|  | 6. O Sistema destaca em vermelho o(s) campo(s) não preenchido(s) pelo Usuário e informa que é obrigatório o preenchimento para que a avaliação seja enviada. |
 | 7. O Usuário submete a avaliação no Sistema. |  |
 |  | 8. O fluxo retorna para o passo 5 do fluxo principal.  |
