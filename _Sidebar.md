@@ -20,6 +20,6 @@
 6.3 [UC003 - Avaliar Conteúdo ](https://github.com/paulohenriquesc28/RNWN/wiki/Prot%C3%B3tipos-de-tela:-Avaliar-Conte%C3%BAdo)<br>
 7. [**Diagrama de classes de domínio**](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio)<br>
 7.1 [Substantivos utilizados](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio#identificando-as-classes-a-partir-dos-casos-de-uso)<br>
-7.2 [Diagrama de classes]()<br>
+7.2 [Diagrama de classes](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio#diagrama-de-classes)<br>
 7.3 [Dicionário](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio#dicion%C3%A1rio)<br>
-7.3 [Multiplicidades]()<br>
+7.3 [Multiplicidades](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio#multiplicidades)<br>
