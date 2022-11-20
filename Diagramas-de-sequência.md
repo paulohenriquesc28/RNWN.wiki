@@ -1,5 +1,3 @@
-## Protótipos de telas
-
 <ul>
 <li>
 <strong>Luiz Gabriel:</strong>
