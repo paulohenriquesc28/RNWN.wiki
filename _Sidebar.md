@@ -24,6 +24,6 @@
 7.3 [Multiplicidades](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio#multiplicidades)<br>
 7.4 [Diagrama de classes](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-de-Classes-de-Dom%C3%ADnio#diagrama-de-classes)<br>
 8. [**Diagrama de sequência dos Casos de uso principais**](https://github.com/paulohenriquesc28/RNWN/wiki/Diagramas-de-sequ%C3%AAncia)<br>
-8.1 [UC001 - Solicitar Análise de Conteúdo]()<br>
+8.1 [UC001 - Solicitar Análise de Conteúdo](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-caso-de-uso:-Solicitar-An%C3%A1lise-de-Conte%C3%BAdo)<br>
 8.2 [UC002 - Avaliar solicitação de conteúdo](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-caso-de-uso:-Avaliar-solicita%C3%A7%C3%A3o-de-conte%C3%BAdo)<br>
-8.3 [UC003 - Avaliar Conteúdo ]()<br>
+8.3 [UC003 - Avaliar Conteúdo ](https://github.com/paulohenriquesc28/RNWN/wiki/Diagrama-caso-de-uso:-Avaliar-Conte%C3%BAdo)<br>
