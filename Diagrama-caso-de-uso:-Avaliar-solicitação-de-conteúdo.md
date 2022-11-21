@@ -10,4 +10,7 @@ TIA: 32138121<br>
 <li>Finaliza avaliação do conteúdo</li>
 </ul>
 
+## Diagrama Inicial:
+
 ## Diagrama de Sequencia:
+![Diagrama de sequencia de caso de uso](https://user-images.githubusercontent.com/50509609/202954347-79f5a2cc-91a1-4b5e-aba3-3bd3e3a9f5f0.png)
