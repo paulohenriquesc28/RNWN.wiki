@@ -11,23 +11,31 @@ TIA: 42082293
 | Sumário | Permite que o pesquisador solicite uma análise de conteúdos através da plataforma RNWN |
 | Complexidade | Alto |
 | Pré condições  | O pesquisador deve estar logado e credenciado na plataforma |
-| Pós condições  | Solicitação de análise gerada |
+| Pós condições  | Solicitação de análise criada e encaminhada a um apurador|
 | Pontos de inclusão | Não há  |
 | Pontos de extensão | Não há |
 
+
+### Fluxo Principal
 | Ações do ator | Ações do sistema |
 | ------------- | ---------------- |
-|  | 1. O sistema solicita que o pesquisador anexe os arquivos que deseja enviar. |
-| 2. O pesquisador anexa os arquivos a serem enviados. |  |
-|  | 3. O sistema valida o tipo dos arquivos anexados. |
-| 4. O pesquisador envia os arquivos. |  |
-|  | 5. O sistema recebe os arquivos. |
-|  | 6. O sistema encaminha os arquivos para o apurador. |
+| 1. O pesquisador preenche o formulário de solicitação (título, descrição e arquivos) |  |
+| 2. O pesquisador envia o formulário de solicitação |  |
+|  | 3. O sistema recebe as informações do formulário de solicitação |
+|  | 4. O sistema valida as informações do formulário de solicitação. |
+|  | 5. O sistema gera, a partir das informações, um conteúdo a ser anexado a uma solicitação. |
+|  | 6. O sistema procura por apuradores disponíveis |
+|  | 7. O sistema seleciona um apurador disponível |
+|  | 8. O sistema cria, a partir do pesquisador, do conteúdo gerado e do apurador selecionado, uma nova solicitação. |
+|  | 9. O sistema encaminha a solicitação criada para o apurador selecionado |
+|  | 10. O sistema define o status da solicitação encaminhada como 'em análise' |
+|  | 12. O sistema retorna uma mensagem de sucesso ao pesquisador |
+| 13. Pesquisador visualiza mensagem de sucesso. |  |
 
 
-### Fluxo alternativo - Passo 3: tipo dos arquivos inválido.
+### Fluxo Alternativo - Passo 4: informações do formulário inválidas.
 | Ações do ator | Ações do sistema |
 | ------------- | ---------------- |
-|  | 4. O sistema informa que o tipo de arquivo anexado é inválido. |
-|  | 5. O sistema pede que o usuário anexe arquivos com tipos válidos.|
-|  | 6. O fluxo retorna para o passo 2 do fluxo principal. |
+|  | 5. O sistema informa quais campos do formulário são inválidas. |
+|  | 5. O sistema pede para que o pesquisador corrija as inconsistências.|
+|  | 6. O fluxo retorna para o passo 1 do fluxo principal. |
