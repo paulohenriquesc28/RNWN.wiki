@@ -12,5 +12,6 @@
 <hr>
 
 <h3>Diagrama de Sequência</h3>
+<p>Este diagrama de sequência foi criado com base na especificação de caso de uso 'Solicitar Análise de Conteúdo' presente nesta wiki.</p>
 <img src="https://raw.githubusercontent.com/paulohenriquesc28/RNWN/main/img/diagramasSequencia/luiz/diagramaSequencia%20-%20SolicitarAnaliseConteudo.jpg"/>
 
