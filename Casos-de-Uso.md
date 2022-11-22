@@ -71,7 +71,7 @@
         <tr>
             <td>Solicitar análise de conteúdo</td>
             <td>Pesquisador</td>
-            <td>O pesquisador irá enviar um conteúdo para análise. Ele irá preencher uma solicitação, que será enviada para o Sistema e, posteriormente, encaminhada para um Apurador realizar a análise.</td>
+            <td>O pesquisador irá enviar um conteúdo para análise. Ele irá preencher um formulário de solicitação, que será enviado para o Sistema e, posteriormente, encaminhado para um Apurador realizar a análise.</td>
         </tr>
         <tr>
             <td>Visualizar solicitações</td>
