@@ -24,9 +24,8 @@
 
 <hr>
 
-<h2>Fluxo Alternativo</h2>
+<h2>Fluxo Alternativo - informações do formulário inválidas</h2>
 
-<h2>Tipo dos arquivos inválido.</h2>
 <h3>Preenchimento do formulário da solicitação de análise de conteúdo</h3>
 <p>O usuário anexa um arquivo de tipo inválido no formulário.</p>
 <img src="https://github.com/paulohenriquesc28/RNWN/blob/main/img/prototipos/luiz/Solicitar%20An%C3%A1lise%20de%20Conte%C3%BAdo%20-%20Preenchido%20Errado.png?raw=true">
