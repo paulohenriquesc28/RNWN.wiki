@@ -25,7 +25,7 @@ TIA: 32138121
 | 4. Apurador faz a análise da solicitação | |
 | 5. Apurador aprova a solicitação | |
 | 6. Apurador envia aprovação para o sistema | |
-| | 7. Sistema registra que a solicitação foi aprovada pelo apurador|
+| | 7. Sistema registra que o veredito da avaliação foi aprovação |
 | | 8. Sistema disponibiliza o conteúdo para o usuário visualizar no RNWN |
 | | 9. Sistema notifica que o conteúdo foi disponibilizado com sucesso |
 | | 10. Sistema encerra fluxo |
@@ -49,7 +49,7 @@ TIA: 32138121
 | ------------- | ------------- |
 | 5. Apurador reprova a solicitação | |
 | 6. Apurador envia reprovação para o sistema | |
-| | 7. Sistema registra que a solicitação foi reprovada pelo apurador|
-| | 8. Sistema não disponibiliza o conteúdo no RNWN |
-| | 9.Sistema notifica que o conteúdo não foi disponibilizado com sucesso |
+| | 7. Sistema registra que o veredito da avaliação foi reprovação |
+| | 8. Sistema não disponibiliza o conteúdo para o usuário visualizar no RNWN |
+| | 9. Sistema notifica que o conteúdo não foi disponibilizado com sucesso |
 | | 10. Sistema encerra fluxo |
