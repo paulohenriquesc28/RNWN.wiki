@@ -109,32 +109,32 @@
 <ul>
     <li>Pesquisador</li>
     <ul>
-        <li>Um pesquisador pode enviar várias solicitações</li>
-        <li>Um pesquisador pode ser o autor de vários conteúdos</li>
+        <li>Um pesquisador pode enviar zero ou muitas solicitações</li>
+        <li>Um pesquisador pode criar zero ou muitos conteúdos</li>
     </ul>
     <li>Solicitação</li>
     <ul>
-        <li>Uma solicitação está atrelada apenas a um pesquisador.</li>
+        <li>Uma solicitação é enviada por apenas um pesquisador.</li>
         <li>Uma solicitação é apurada por apenas um apurador.</li>
-        <li>Uma solicitação contém apenas um conteúdo.</li>
+        <li>Uma solicitação é composta por apenas um conteúdo.</li>
     </ul>
     <li>Conteúdo</li>
     <ul>
-        <li>Um conteúdo pertence a apenas um pesquisador.</li>
-        <li>Um conteúdo pode ter várias avaliações</li>
+        <li>Um conteúdo é criado por apenas um pesquisador.</li>
+        <li>Um conteúdo possui zero ou muitas avaliações</li>
     </ul>
     <li>Apurador</li>
     <ul>
-        <li>Um apurador pode apurar várias solicitações</li>
+        <li>Um apurador pode apurar zero ou muitas solicitações</li>
     </ul>
     <li>Usuário</li>
     <ul>
-        <li>Um usuário pode fazer várias avaliações</li>
+        <li>Um usuário pode fazer zero ou muitas avaliações</li>
     </ul>
     <li>Avaliação</li>
     <ul>
-        <li>Uma avaliação corresponde a um conteúdo</li>
-        <li>Uma avaliação pertence a um usuário</li>
+        <li>Uma avaliação corresponde a apenas um conteúdo</li>
+        <li>Uma avaliação é realizada por apenas um usuário</li>
     </ul>
 </ul>
 
