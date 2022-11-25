@@ -11,5 +11,4 @@ TIA: 32138121<br>
 </ul>
 
 ## Diagrama de sequencia:
-![Diagrama de sequencia de caso de uso](https://user-images.githubusercontent.com/50509609/202954347-79f5a2cc-91a1-4b5e-aba3-3bd3e3a9f5f0.png)<br>
-**(não consegui usar o StarUML pois toda vez ficava falando de licença.)
+![diagrama de sequencia](https://user-images.githubusercontent.com/50509609/203880152-8ce7421d-d5c7-439f-9c58-56a43f8d6235.png)
