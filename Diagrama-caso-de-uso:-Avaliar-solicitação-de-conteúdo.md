@@ -4,10 +4,8 @@ TIA: 32138121<br>
 
 <p>Estimulos que o Ator gera e que o Sistema deve responder:</p>
 <ul>
-<li>Buscar Solicitacao</li>
-<li>Selecionar Solicitacao</li>
-<li>Avalia o conteúdo da solicitação</li>
-<li>Finaliza avaliação do conteúdo</li>
+<li>Visualizar solicitações</li>
+<li>Avaliar solicitação</li>
 </ul>
 
 ## Diagrama de sequencia:
