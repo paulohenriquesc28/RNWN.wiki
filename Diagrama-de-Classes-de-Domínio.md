@@ -141,4 +141,4 @@
 <hr>
 
 <h2>Diagrama de Classes</h2>
-<img src="https://raw.githubusercontent.com/paulohenriquesc28/RNWN/main/img/classDiagram.drawio.png">
+<img src="https://raw.githubusercontent.com/paulohenriquesc28/RNWN/main/diagramaDeClasse.jpg">
