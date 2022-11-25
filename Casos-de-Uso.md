@@ -21,7 +21,6 @@
     <ul>
         <li>Visualizar solicitações</li>
         <li>Avaliar solicitação</li>
-        <li>Reprovar solicitação</li>
     </ul>
     <li>Usuário</li>
     <ul>
