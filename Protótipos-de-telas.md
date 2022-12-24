@@ -4,7 +4,7 @@
 <li>
 <strong>Luiz Gabriel:</strong>
 <ul>
-<li><a href="https://github.com/paulohenriquesc28/RNWN/wiki/Prot%C3%B3tipos-de-tela:-Solicitar-An%C3%A1lise-de-Conte%C3%BAdo">UC001 - Solicitar Análise de Conteúdo</a></li>
+<li><a href="https://github.com/paulohenriquesc28/RNWN/wiki/Prot%C3%B3tipo-de-Tela:-Solicitar-An%C3%A1lise-de-Conte%C3%BAdo">UC001 - Solicitar Análise de Conteúdo</a></li>
 </ul>
 </li>
 <li>
